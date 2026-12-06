@@ -1,0 +1,118 @@
+ticker,cik,api_url,sha256,status
+AAPL,320193,https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json,f085735b4d08fb116ade18d24247ffabe11df8eb52eae6556b165831f15ef1ad,ok
+NVDA,1045810,https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json,19ef503a5770f5660964b3c3aea6937579d9b359da344afe6a9adf59c63d26ff,no matching facts
+GOOGL,1652044,https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json,e4b7685f57b8d6fc9be74c23dc891dfd81de5716d0551338914385fa11bf43a6,ok
+MSFT,789019,https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json,8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea,ok
+AMZN,1018724,https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json,acddb7c0a6973a1fd08372de3b292298a34eae7f42a7eedc4bdebd3ac659c8fd,ok
+TSLA,1318605,https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json,c951e0ae2402dd8cf8f39319928adccc4196b997941fe40b0d4d6b8060802db1,ok
+META,1326801,https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json,f8e539cea9d363752df2f9bb33078c19ae897ff7f34d49fe4d9a732d032b94f7,ok
+AVGO,1730168,https://data.sec.gov/api/xbrl/companyfacts/CIK0001730168.json,3bdb6644c12addf1e63c4dc861008d7804fbf3d3f5aa6eb9b97f72c0e89a7adf,no matching facts
+LLY,59478,https://data.sec.gov/api/xbrl/companyfacts/CIK0000059478.json,72ec001637e16887021c76251eaf05056bdaaf9a4e68ef62316b9be99861dbdc,ok
+BRK-B,1067983,https://data.sec.gov/api/xbrl/companyfacts/CIK0001067983.json,ecdd61c2ed055d8c38a9ba64cd3135a27f94580d3a35eba1aad6bd8352f7896c,ok
+WMT,104169,https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json,05aff527f9a1343daa31292b3747885b9dc4dade59223c65e2e142698f9fe93b,ok
+SKHY,2120882,https://data.sec.gov/api/xbrl/companyfacts/CIK0002120882.json,b96b7a32e77b2743abdfd16eb6658798122088f3f679d23a5b256f4e26085bd1,no matching facts
+JPM,19617,https://data.sec.gov/api/xbrl/companyfacts/CIK0000019617.json,e09f9fce698e928f8a4ba63d7d15db06130bba955cbd01ae55f16c03801fa2c8,ok
+MU,723125,https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json,56d14301d93e62b0bef324765be8c70ac7519413b0ba005836886532ceb2aa5f,ok
+V,1403161,https://data.sec.gov/api/xbrl/companyfacts/CIK0001403161.json,ac85fe9b07ad93c9794908d5537c5ebe2f3551af882c3b84fba87bd1b0d76023,ok
+AMD,2488,https://data.sec.gov/api/xbrl/companyfacts/CIK0000002488.json,dcde3491321ccee802ee64ede0c7253ea4f7e4708709122b685ba2a1d7488be8,ok
+XOM,2115436,https://data.sec.gov/api/xbrl/companyfacts/CIK0002115436.json,a645889498c0edf616388372a882fc895a0ed1e6f0e5e3892b99388302552d21,ok
+JNJ,200406,https://data.sec.gov/api/xbrl/companyfacts/CIK0000200406.json,9ce98e50414e9a6704eaf485e1868c2298c6ae36acc85a82c0a3737485303be7,ok
+MA,1141391,https://data.sec.gov/api/xbrl/companyfacts/CIK0001141391.json,eec2f64179fe268380a6f9f4b5e3da53a9c1c5adb988aa31cc40c8372c0d8899,ok
+ASML,937966,https://data.sec.gov/api/xbrl/companyfacts/CIK0000937966.json,28be6fd0f5608350ec396ae5d5097e45da95f4f29ad3fbd19aac328a15cce3d4,no matching facts
+ABBV,1551152,https://data.sec.gov/api/xbrl/companyfacts/CIK0001551152.json,6ec0b9f0faeeb8ec745ed192956acb87604fe695b36755173727c0c789411ff6,ok
+COST,909832,https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json,b675ced201b27ede2b0d26ca6fd873befe96a1afa9679339a2d0b964187dcdff,ok
+PLTR,1321655,https://data.sec.gov/api/xbrl/companyfacts/CIK0001321655.json,2065b0809667e777bd4d328054beef84f271da4ec2f29481765a63009f19f7f8,ok
+CVX,93410,https://data.sec.gov/api/xbrl/companyfacts/CIK0000093410.json,43eaec6a9fa044700a81b6c2283acf92d0e29e710c1c33150429ef5e68e70336,ok
+KO,21344,https://data.sec.gov/api/xbrl/companyfacts/CIK0000021344.json,87a4173fcd3d662d18d19e0e885095aa5e3812b74c54d1ee55808ff1540a8081,ok
+CSCO,858877,https://data.sec.gov/api/xbrl/companyfacts/CIK0000858877.json,b3d819b7b4a3677b36c3e3ee385d868aac6730501150dba541c542de17af7250,ok
+PG,80424,https://data.sec.gov/api/xbrl/companyfacts/CIK0000080424.json,c6ae61e012a2b4aadeaa49400847842dd637a4a4a03cbdf4dfff27dffd78f8d1,ok
+HD,354950,https://data.sec.gov/api/xbrl/companyfacts/CIK0000354950.json,0aa535de219a99716dc9bdcf2d26a28598ef883137f770741042ded520bd546c,ok
+MRK,310158,https://data.sec.gov/api/xbrl/companyfacts/CIK0000310158.json,b8c8442de6a33be22bd258e1649763fc3cd7f0dd9ed678e77f0f0ce982706358,ok
+GE,40545,https://data.sec.gov/api/xbrl/companyfacts/CIK0000040545.json,95ed2ee4383e17c8c50ea84b475a90b8172dc9d1728a330787ec0b7fada60216,ok
+ORCL,1341439,https://data.sec.gov/api/xbrl/companyfacts/CIK0001341439.json,fe93b258bc0ba8f3076ddebb5d8bb91c46deaa1f7b06d2ff2e3eaed85fee8a63,no matching facts
+BAC,70858,https://data.sec.gov/api/xbrl/companyfacts/CIK0000070858.json,20c2dc660aaeafaa7b9e75854c485bbb079fa0aef314e32dd79c29267b7704c3,ok
+INTC,50863,https://data.sec.gov/api/xbrl/companyfacts/CIK0000050863.json,9c568557a91cfbc234c999183d6434f8bbf7b8ebf2f29577f28d761a9becb59d,ok
+PANW,1327567,https://data.sec.gov/api/xbrl/companyfacts/CIK0001327567.json,a1e58d53a63189c6a2ff057acc503008366212e312d0eb429c0cdea613c5561c,ok
+UNH,731766,https://data.sec.gov/api/xbrl/companyfacts/CIK0000731766.json,d75b31039d2282ac4c9725f96571a0acab3742ca8a34c034f625adaabdebe63b,ok
+HSBC,1089113,https://data.sec.gov/api/xbrl/companyfacts/CIK0001089113.json,0aef9c3b58b795d564f1c9093b88e74b4a55b419bd6f6f37348eddf6a6bbf2d7,no matching facts
+AZN,901832,https://data.sec.gov/api/xbrl/companyfacts/CIK0000901832.json,f8ee3de56da6ad61aca941be6c4d301e0a2edd61519473aa237f05c26d05206c,no matching facts
+NVS,1114448,https://data.sec.gov/api/xbrl/companyfacts/CIK0001114448.json,5cbc819f39d5ded8f47eb71706040a94e2f4fc7cb7444618fc0874460780fa6d,no matching facts
+PM,1413329,https://data.sec.gov/api/xbrl/companyfacts/CIK0001413329.json,f58cd15a2dadd8202ce34e64dbba0b73ab8710032a0b52ea973cb241a6138709,ok
+MS,895421,https://data.sec.gov/api/xbrl/companyfacts/CIK0000895421.json,9350033404e7c6f98860930eff13456a515d7082231e093f1981c5bce1004c81,ok
+SHEL,1306965,https://data.sec.gov/api/xbrl/companyfacts/CIK0001306965.json,983ef410d735b30a1887f61084d4e2c5e67dfc1ec6817c824cabb5b40910de60,no matching facts
+AMAT,6951,https://data.sec.gov/api/xbrl/companyfacts/CIK0000006951.json,65ecfedd5bfd3768d30286b52badee080c655cc8d1077524bdb6ca8928380fa7,no matching facts
+CAT,18230,https://data.sec.gov/api/xbrl/companyfacts/CIK0000018230.json,0fe50d57bf90ee91f2997ca309353b4b86c2adc192ba9c469623ea7c2f52cfb7,ok
+TXN,97476,https://data.sec.gov/api/xbrl/companyfacts/CIK0000097476.json,5ac0e3044f2368fe3dcce665440317bda9ce766feb27fd382e563593192ee80d,ok
+RTX,101829,https://data.sec.gov/api/xbrl/companyfacts/CIK0000101829.json,24494083f9c3c39826a9fe6ce29da4dcd4777701e72c59b507e8e2dd15d15ed5,ok
+LRCX,707549,https://data.sec.gov/api/xbrl/companyfacts/CIK0000707549.json,46289dd93caeb9cf61ad8a0884f51999549c8179f17ad7b0ef9bdadfe9aff626,ok
+RY,1000275,https://data.sec.gov/api/xbrl/companyfacts/CIK0001000275.json,e11945ffc732bb3ccc74d3196ef3588261f2acc2137441934716e845e202dcf4,no matching facts
+AMGN,318154,https://data.sec.gov/api/xbrl/companyfacts/CIK0000318154.json,fc0346d9b99fb7e42d6d7a4c1f2c674c89a41002ee7c7bc3656e980b3d8d0c75,ok
+TMO,97745,https://data.sec.gov/api/xbrl/companyfacts/CIK0000097745.json,c1702c20855e7f135eaea324dd0f46468bcd51f5a4f6846cc3f62e36cc71cf69,ok
+TM,1094517,https://data.sec.gov/api/xbrl/companyfacts/CIK0001094517.json,30c2887588106ce96cc955b14024fc0f10e6e752bf0937bd3ed532d077378452,no matching facts
+NFLX,1065280,https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json,fd31bc147b36495f6912e063188aea71434077236f4e995268620b47fda99e61,ok
+ANET,1596532,https://data.sec.gov/api/xbrl/companyfacts/CIK0001596532.json,3c6e88dae7c6ee8891f2c4eacdfff23599876320021bb2c568754ace3015a457,ok
+WFC,72971,https://data.sec.gov/api/xbrl/companyfacts/CIK0000072971.json,9fd2a307012012ecafae7ce2539b8c633a1f2301d9002fd3e715096f2b25966f,ok
+GS,886982,https://data.sec.gov/api/xbrl/companyfacts/CIK0000886982.json,20369d1db3554e4753c3d90ad5d0049ed40ae8c92d7bc6b35e04ac29771199dc,ok
+CRWD,1535527,https://data.sec.gov/api/xbrl/companyfacts/CIK0001535527.json,548a35b1b41837c602b93c13d7d3b7ede62aef1ed15a943f543aa00aafd82ed8,ok
+LIN,1707925,https://data.sec.gov/api/xbrl/companyfacts/CIK0001707925.json,faeccf860ecf8f18af89c7f059191b0aa900d00645f1a0168b8511b1cbbe1b9f,ok
+SAP,1000184,https://data.sec.gov/api/xbrl/companyfacts/CIK0001000184.json,db2192295bd053afe068c587088c670429ca588a9e5b5da023e5765a2c211c15,no matching facts
+IBM,51143,https://data.sec.gov/api/xbrl/companyfacts/CIK0000051143.json,1bfd701ddbd3a171d7e1279a78f8ba305d85784ff0335a3c736ffec460750ab2,ok
+MUFG,67088,https://data.sec.gov/api/xbrl/companyfacts/CIK0000067088.json,e88a7db2dfb93bf6f94e6cbdb8e4a5d8a1cef2245c9cf96f00db016c0cbd46d0,no matching facts
+DIS,1744489,https://data.sec.gov/api/xbrl/companyfacts/CIK0001744489.json,e1ec77cdb22f421ebc1d9c03c4a46526ad642a668682e50a9e8cdf262c81b210,ok
+DELL,1571996,https://data.sec.gov/api/xbrl/companyfacts/CIK0001571996.json,6e91eb4af5e3e0bd3885e0d93f3590846e6f78a14c6403138d171f762fe9160d,no matching facts
+BABA,1577552,https://data.sec.gov/api/xbrl/companyfacts/CIK0001577552.json,f279f7ebed84764698a3a232290c428d2f5afa094dcaee5c9537b7e0affe26fd,no matching facts
+GILD,882095,https://data.sec.gov/api/xbrl/companyfacts/CIK0000882095.json,1c6c241ddb137215b2d1c2496e64895b3287ae59ae2fe963cf4fa725d0856e3d,ok
+GEV,1996810,https://data.sec.gov/api/xbrl/companyfacts/CIK0001996810.json,1f824563aae3bc13d97f82cb379cf644d9bdc2c1e10fa12493f7dfb626cbdfce,ok
+AXP,4962,https://data.sec.gov/api/xbrl/companyfacts/CIK0000004962.json,e0f88341930d943f34039276fcd1ff8650219870001b035dc6e107e7f74d87a9,ok
+APH,820313,https://data.sec.gov/api/xbrl/companyfacts/CIK0000820313.json,e2f254c81670b79471a615be4fd7b602663d737f96164bfdca03d226353aff3c,ok
+KLAC,319201,https://data.sec.gov/api/xbrl/companyfacts/CIK0000319201.json,8ea6c6f7736584ef70736dfcaea371bcad8d442708a590ad93332f13cff9125f,ok
+C,831001,https://data.sec.gov/api/xbrl/companyfacts/CIK0000831001.json,c58881168daae87cdd1f4fce4932c5946d893542d01c276bb89e3b9a4cd5a719,no matching facts
+ARM,1973239,https://data.sec.gov/api/xbrl/companyfacts/CIK0001973239.json,651fdfaf59d4812668f2a390a44d3a9fb6387f308a4d0aad0436d239455b0935,no matching facts
+VZ,732712,https://data.sec.gov/api/xbrl/companyfacts/CIK0000732712.json,2c96d7090f7f3461177ad2d2dc84806d057380b1efe87a3129e1de9a845b6422,ok
+TTE,879764,https://data.sec.gov/api/xbrl/companyfacts/CIK0000879764.json,3ca45e4a26d4b49f0bbcbe7bbfa8927e311b6057eb72e7a16660d309c54c5eed,no matching facts
+PEP,77476,https://data.sec.gov/api/xbrl/companyfacts/CIK0000077476.json,a764921d09591614e55f734fd3e5f3532319c68fab9d691c61c17fc03b8a396b,ok
+MCD,63908,https://data.sec.gov/api/xbrl/companyfacts/CIK0000063908.json,426688e51562a0bf08a4ede782fbaa7ff97eed5c18477bcffab165b3d5743359,ok
+BHP,811809,https://data.sec.gov/api/xbrl/companyfacts/CIK0000811809.json,4b40f1150680057f69333d6bab42ed44205b5afab467d0bfddb0fe85f1ce3810,no matching facts
+TD,947263,https://data.sec.gov/api/xbrl/companyfacts/CIK0000947263.json,eafe7744e0d00ab020fe5979ab89d1059cf3339af87974b33d53b1deb9f2c2f9,no matching facts
+QCOM,804328,https://data.sec.gov/api/xbrl/companyfacts/CIK0000804328.json,8815957bbed4b0e3fedfd885ab4f8eba03cecf735a67aca37f6e7c0467541fbe,ok
+ABT,1800,https://data.sec.gov/api/xbrl/companyfacts/CIK0000001800.json,07c6a6a73334630e83560b643ca9721fbf092ef2c843cb8fb0d449ffb8bfacf8,ok
+SHOP,1594805,https://data.sec.gov/api/xbrl/companyfacts/CIK0001594805.json,1202314de96b87f617c7ea86379c9def933e4753dcd174c3248dfd5cee0b966d,ok
+BLK,2012383,https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json,433252efcac82512f7ddea1f332d5ad9f8946a6cca98c85c2db11fc6c3caff94,ok
+UNP,100885,https://data.sec.gov/api/xbrl/companyfacts/CIK0000100885.json,0ad87b2eccbaeb0c2685e9aa7de2d79142b3885986a3a94ee64de2e3eb1b5d6f,ok
+NVO,353278,https://data.sec.gov/api/xbrl/companyfacts/CIK0000353278.json,8f0c1f318ccb9d225ba52d29297717f70e56f39658411d711fe34f9209d5f23b,no matching facts
+TMUS,1283699,https://data.sec.gov/api/xbrl/companyfacts/CIK0001283699.json,37c19bd2a568588477360bbc93987a1e5e1f50a132c6e52c556c4003a0d60bc4,ok
+NEE,753308,https://data.sec.gov/api/xbrl/companyfacts/CIK0000753308.json,99e84510f602363147dc6c83321aa76859e185d0807019d1efc9e0da60491954,no matching facts
+ADI,6281,https://data.sec.gov/api/xbrl/companyfacts/CIK0000006281.json,79536334886d063310079ce5b7f391648060e9116e6051de10a3eeeba3609c56,ok
+WELL,766704,https://data.sec.gov/api/xbrl/companyfacts/CIK0000766704.json,064ea0abf437fac5a6ceb48246fdd397e9def28ea09d70289f929ba8ecd22c5a,ok
+DE,315189,https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json,b845478ca3e2c2a83471cfb92524b33d83ec47fd3c1c68614f3f2487f1606b6c,no matching facts
+SAN,891478,https://data.sec.gov/api/xbrl/companyfacts/CIK0000891478.json,84a35d3cb527df80d67175f2ee192bca07c9172ff2e8f62a1f1d2176bb5a5247,no matching facts
+COP,1163165,https://data.sec.gov/api/xbrl/companyfacts/CIK0001163165.json,ff9fe5718463fb92148c7a1c1d8d55118337258af6533d896723d4935729b4c2,ok
+SCHW,316709,https://data.sec.gov/api/xbrl/companyfacts/CIK0000316709.json,55ba2c693da17a4f00ec4050154f31146ea0a3983902b444aae844cd41df7923,ok
+PFE,78003,https://data.sec.gov/api/xbrl/companyfacts/CIK0000078003.json,8f379293683cf844f7305fbf11e15716090a9cfe2a2af9cc0ef35bb4d77c6bce,ok
+CRM,1108524,https://data.sec.gov/api/xbrl/companyfacts/CIK0001108524.json,a89be8715e056f1cadffdcd9616676ec1949107233b11f430a8183f88ca4ae15,no matching facts
+DHR,313616,https://data.sec.gov/api/xbrl/companyfacts/CIK0000313616.json,490c60712f8b9aafe5ad232e8d053a26205b5517f8f4679432503f7768574efb,ok
+SONY,313838,https://data.sec.gov/api/xbrl/companyfacts/CIK0000313838.json,3cd8eac4bce50f7403d8c367b5a3a315611b041599b95fb7aa250897ad4367aa,no matching facts
+BUD,1668717,https://data.sec.gov/api/xbrl/companyfacts/CIK0001668717.json,a59b21bffeb1cc21266f31e0854822b5f50a45b320a2d66f3faceddaad189fae,no matching facts
+T,732717,https://data.sec.gov/api/xbrl/companyfacts/CIK0000732717.json,438d1c67733ab15339da5b9b964e209f8a496c484c62246af68d726c0b78285f,ok
+TJX,109198,https://data.sec.gov/api/xbrl/companyfacts/CIK0000109198.json,1eabbb0bafa52957d9fca626970501dbbe5a2b663fec8b10de72cfa76e872e1d,ok
+BX,1393818,https://data.sec.gov/api/xbrl/companyfacts/CIK0001393818.json,87c3e84295dba99c9f8893e09ebd76248bc15aa9692b23512b856cd07b848106,ok
+SMFG,1022837,https://data.sec.gov/api/xbrl/companyfacts/CIK0001022837.json,e8820eca53abaa426609c3777f6a2683d5442964ca8350e52cb93ea77de42562,no matching facts
+HTHIY,47710,https://data.sec.gov/api/xbrl/companyfacts/CIK0000047710.json,56e15f8ba1eaa55531003ae2fa1f3292630f1cd2381635db12be476b7365f136,no matching facts
+HDB,1144967,https://data.sec.gov/api/xbrl/companyfacts/CIK0001144967.json,6a86c7334d16cdf181c7f62932810ccf2e8213761ea3144719faef9aa69f6ad1,no matching facts
+ISRG,1035267,https://data.sec.gov/api/xbrl/companyfacts/CIK0001035267.json,d578eb4badb770a0bc4d6c3108818e197c42f62ac62728431139f877f9108f0d,ok
+CB,896159,https://data.sec.gov/api/xbrl/companyfacts/CIK0000896159.json,2afcfb59864f71e3a8df4439cb3d06b4f8a19f7460a446b95d69da797e349dc3,ok
+APP,1751008,https://data.sec.gov/api/xbrl/companyfacts/CIK0001751008.json,5a74cbf4b23978e7967e78dc9fff11def18a0b96af2315f4c81bb4891fdf1789,ok
+MRVL,1835632,https://data.sec.gov/api/xbrl/companyfacts/CIK0001835632.json,c27d48e6c5ded6b8dc1194e893c96061d3dca964f87f7e5227f276a504e2c6fa,ok
+UL,217410,https://data.sec.gov/api/xbrl/companyfacts/CIK0000217410.json,c6b4c7fd7cdf1544ff97c974d76f8a3946c46407e7223d15eded798c154f8955,no matching facts
+UBS,1610520,https://data.sec.gov/api/xbrl/companyfacts/CIK0001610520.json,9022d33b731de76b10b3b055524398860164403375dda07f849d2824a8ef2c66,no matching facts
+LMT,936468,https://data.sec.gov/api/xbrl/companyfacts/CIK0000936468.json,4cb5d1418e5c1b20be5d26085998d96bf1eef45015395fa49df6bac2ac0ffad5,ok
+BA,12927,https://data.sec.gov/api/xbrl/companyfacts/CIK0000012927.json,794d5fb4c83e163b258afbc6828a6d9ce6657f3dae28d5fce0c29623619a957d,ok
+ETN,1551182,https://data.sec.gov/api/xbrl/companyfacts/CIK0001551182.json,c1ef3cbb7cc1226ff23bdd5c364f0923c23121844efb9d82d188fe2a667b2761,ok
+STX,1137789,https://data.sec.gov/api/xbrl/companyfacts/CIK0001137789.json,427554dd43058a9b743b8cfabff1e59f481448c3bd99927b100a87c403955829,ok
+UBER,1543151,https://data.sec.gov/api/xbrl/companyfacts/CIK0001543151.json,0bab135a40ee6e9c564e1eab82b9951bce782bdaa4cb13eacdc091f251ed8529,ok
+ACN,1467373,https://data.sec.gov/api/xbrl/companyfacts/CIK0001467373.json,83258e85f0e5ef6d55fe62cb43365d5bb764c3eb0786f05c13c57becd99d5fd8,ok
+SPGI,64040,https://data.sec.gov/api/xbrl/companyfacts/CIK0000064040.json,79c39e9f5b0efda9d851cb0a6ecf629f958360bd47c71a80a5430574773587bb,ok
+LOW,60667,https://data.sec.gov/api/xbrl/companyfacts/CIK0000060667.json,728985d8461419111c2bb51a7092f1c3e858910a505eee0f37ed4e2b857e5da2,ok
+VRTX,875320,https://data.sec.gov/api/xbrl/companyfacts/CIK0000875320.json,f945af214c4a738f8210c12cd72e3aeedd9257f77a8e0c060a23262ac1ae4e25,ok
+BBVA,842180,https://data.sec.gov/api/xbrl/companyfacts/CIK0000842180.json,be3f4c70dd9ed5dc7bfc0e97398f3cda58c4f4ce745a9aa7fc1475533f69b113,no matching facts
+PGR,80661,https://data.sec.gov/api/xbrl/companyfacts/CIK0000080661.json,26495558eb833e768e3b0b2d280b15bd7452acfb8fa027ea5c20e93cf7257a18,ok

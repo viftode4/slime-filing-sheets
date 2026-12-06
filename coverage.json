@@ -1,0 +1,43 @@
+{
+  "competing_duration_groups": 416,
+  "issuers_with_competing_durations": 69,
+  "original_10k_filings_with_annual_diluted_eps": 7,
+  "same_end_quarter_diluted_eps_present": 1,
+  "original_10k_filings": {
+    "0000320193-26-000026": {
+      "ticker": "AAPL",
+      "year_end": "2026-09-26",
+      "standalone_quarter_present": false
+    },
+    "0001467373-26-000049": {
+      "ticker": "ACN",
+      "year_end": "2026-08-31",
+      "standalone_quarter_present": true
+    },
+    "0000006281-26-000089": {
+      "ticker": "ADI",
+      "year_end": "2026-10-31",
+      "standalone_quarter_present": false
+    },
+    "0000909832-26-000093": {
+      "ticker": "COST",
+      "year_end": "2026-08-30",
+      "standalone_quarter_present": false
+    },
+    "0001744489-26-000066": {
+      "ticker": "DIS",
+      "year_end": "2026-10-03",
+      "standalone_quarter_present": false
+    },
+    "0000723125-26-000023": {
+      "ticker": "MU",
+      "year_end": "2026-09-03",
+      "standalone_quarter_present": false
+    },
+    "0000804328-26-000128": {
+      "ticker": "QCOM",
+      "year_end": "2026-09-27",
+      "standalone_quarter_present": false
+    }
+  }
+}

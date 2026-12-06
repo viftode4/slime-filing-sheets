@@ -1,0 +1,11 @@
+{
+  "filed_from_inclusive": "2026-10-01",
+  "filed_through_exclusive": "2026-12-04",
+  "filings": 83,
+  "issuers_fetched": 117,
+  "issuers_requested": 117,
+  "issuers_with_observations": 83,
+  "keys": 1476,
+  "multiple_value_keys": 0,
+  "rows": 1476
+}
